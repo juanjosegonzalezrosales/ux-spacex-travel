@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UberX | Inicio</title>
+    <link rel="stylesheet" href="../css/app.css">
+    <link rel="stylesheet" href="../css/utils.css">
+</head>
+<body>
+
+    <main class="dispositivo-contenedor">
+        
+        <div class="inicio-contenido">
+            
+            <header class="inicio__cabecera">
+                <img src="../assets/img/perfil.avif" alt="Foto de perfil de William Teig" class="inicio__avatar">
+                <h1 class="inicio__saludo">William Teig</h1>
+            </header>
+
+            <section class="tarjeta-glass inicio__banner">
+                <div class="inicio__banner-info">
+                    <h2 class="inicio__banner-titulo">Always Wear Your Helmet When Traveling In Space</h2>
+                    <a href="#" class="inicio__banner-enlace">About Safe Space Flight ›</a>
+                </div>
+                <img src="../assets/img/astronauta1.png" alt="Ilustración de astronauta saludando" class="inicio__banner-img">
+            </section>
+
+            <section class="inicio__acciones">
+                <button class="accion-btn">
+                    <img src="../assets/img/cohete.png" alt="Ícono de cohete" class="accion-btn__icono">
+                    <span class="accion-btn__texto">Travel</span>
+                </button>
+                <button class="accion-btn">
+                    <img src="../assets/img/planeta.png" alt="Ícono de planeta" class="accion-btn__icono">
+                    <span class="accion-btn__texto">Explore</span>
+                </button>
+                <button class="accion-btn">
+                    <img src="../assets/img/astronautapeque.png" alt="Ícono de astronauta pequeño" class="accion-btn__icono">
+                    <span class="accion-btn__texto">Book</span>
+                </button>
+            </section>
+
+            <div class="tarjeta-glass inicio__buscador">
+                <input type="text" placeholder="Where to...?" class="inicio__buscador-input" aria-label="Buscar destino">
+                <button class="inicio__buscador-tiempo" aria-label="Seleccionar momento del viaje">
+                    <span class="inicio__buscador-reloj">🕒</span> Now ⌄
+                </button>
+            </div>
+
+            <section class="inicio__destinos">
+                <ul class="lista-destinos">
+                    <li class="lista-destinos__item">
+                        <img src="../assets/img/planetaTierra.avif" alt="Planeta Tierra" class="lista-destinos__img">
+                        <div class="lista-destinos__info">
+                            <h3 class="lista-destinos__titulo">Earth</h3>
+                            <p class="lista-destinos__subtitulo">Solar System, Planet 4</p>
+                        </div>
+                    </li>
+                    <li class="lista-destinos__item">
+                        <img src="../assets/img/marte.avif" alt="Planeta Marte" class="lista-destinos__img">
+                        <div class="lista-destinos__info">
+                            <h3 class="lista-destinos__titulo">Mars</h3>
+                            <p class="lista-destinos__subtitulo">Solar System, Planet 5</p>
+                        </div>
+                    </li>
+                    <li class="lista-destinos__item">
+                        <img src="../assets/img/estacionEspacial.avif" alt="Estación Espacial Internacional" class="lista-destinos__img">
+                        <div class="lista-destinos__info">
+                            <h3 class="lista-destinos__titulo">International Space Station</h3>
+                            <p class="lista-destinos__subtitulo">Low Earth Orbit</p>
+                        </div>
+                    </li>
+                    <li class="lista-destinos__item">
+                        <img src="../assets/img/luna.png" alt="La Luna" class="lista-destinos__img">
+                        <div class="lista-destinos__info">
+                            <h3 class="lista-destinos__titulo">Moon</h3>
+                            <p class="lista-destinos__subtitulo">High Earth Orbit</p>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+        </div>
+
+        <nav class="navegacion-inferior">
+            <ul class="navegacion-inferior__lista">
+                <li class="navegacion-inferior__item">
+                    <a href="home.html" class="navegacion-inferior__enlace navegacion-inferior__enlace--activo" aria-current="page">
+                        <span class="navegacion-inferior__icono">🏠</span>
+                        Home
+                    </a>
+                </li>
+                <li class="navegacion-inferior__item">
+                    <a href="journeys.html" class="navegacion-inferior__enlace">
+                        <span class="navegacion-inferior__icono">🌍</span>
+                        Journeys
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+    </main>
+
+</body>
+</html>
