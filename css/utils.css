@@ -295,3 +295,240 @@
 .navegacion-inferior__icono {
     font-size: 1.2rem;
 }
+
+/* =========================================
+   VISTA: Travel - Map Overview
+   ========================================= */
+
+.dispositivo-contenedor--mapa {
+    background: radial-gradient(circle at center, #1a1a2e 0%, #000000 100%);
+    display: flex;
+    flex-direction: column;
+}
+
+.boton-volver {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+    border-radius: 12px;
+    color: white;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    z-index: 20;
+}
+
+/* --- Mapa y Chips --- */
+.mapa-estelar {
+    position: relative;
+    width: 100%;
+    flex-grow: 1; /* Ocupa el espacio restante arriba del panel */
+    overflow: hidden;
+    background-color: #000;
+}
+
+.mapa-estelar__fondo {
+    width: 100%;
+    height: 58%;
+    object-fit: cover; /* Asegura que la imagen llene el espacio sin deformarse */
+    display: block;
+}
+
+.mapa__chip {
+    position: absolute;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    padding: 0.6rem 1rem;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+    font-size: 0.9rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    z-index: 10;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+/* Posicionamiento sobre la imagen de fondo */
+
+/* Cerca de la Tierra (Abajo a la izquierda) */
+.mapa__chip--tierra {
+    bottom: 55%; /* Ajustado para que se vea justo arriba del panel contraído */
+    left: 5%;
+}
+
+/* Cerca de Marte (Arriba a la derecha) */
+.mapa__chip--marte {
+    top: 10%;
+    right: 18%;
+}
+
+.mapa__flecha {
+    opacity: 0.6;
+    font-size: 1.1rem;
+}
+
+/* --- LÓGICA DEL BOTTOM SHEET (El Checkbox Hack) --- */
+.panel-control-check {
+    display: none; /* Escondemos el checkbox */
+}
+
+.panel-deslizable {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 320px; /* Altura por defecto (Contraído) */
+    background: rgba(28, 25, 45, 0.95);
+    backdrop-filter: blur(20px);
+    border-radius: 30px 30px 0 0;
+    transition: height 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    padding: 10px 20px 30px;
+    z-index: 30;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Cuando el checkbox está activado, el panel crece */
+.panel-control-check:checked + .panel-deslizable {
+    height: 80vh; /* Altura expandido */
+}
+
+.panel-deslizable__tirador {
+    width: 40px;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 2px;
+    margin: 5px auto 15px;
+    cursor: pointer;
+    display: block;
+}
+
+.panel-deslizable__alerta {
+    text-align: center;
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 5px;
+}
+
+.panel-deslizable__scroll {
+    overflow-y: auto;
+    flex-grow: 1;
+}
+
+/* --- Lista de Naves --- */
+.lista-naves {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.nave-item {
+    padding: 1rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    opacity: 0.4; /* Opacidad baja para los no seleccionados */
+    transition: 0.3s;
+}
+
+.nave-item--activo {
+    opacity: 1;
+}
+
+/* Ocultar naves extras cuando el panel está contraído */
+.panel-control-check:not(:checked) + .panel-deslizable .nave-item:not(.nave-item--activo) {
+    display: none;
+}
+
+.nave-item__grid {
+    display: grid;
+    grid-template-columns: 60px 1fr auto;
+    align-items: center;
+    gap: 15px;
+}
+
+.nave-item__img { width: 100%; }
+.nave-item__nombre { font-size: 1.1rem; }
+.nave-item__pasajeros { font-size: 0.8rem; opacity: 0.7; margin-left: 5px; }
+.nave-item__detalle { font-size: 0.8rem; opacity: 0.6; margin-top: 4px; }
+.nave-item__duracion { font-size: 0.75rem; color: var(--accent); margin-top: 2px; }
+.nave-item__precio { font-size: 1.2rem; font-weight: 600; display: flex; align-items: center; gap: 5px; }
+
+/* --- Acciones y Swipe --- */
+.panel-acciones {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.accion-link {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    padding: 10px 5px;
+}
+
+.accion-link__flecha { margin-left: auto; opacity: 0.5; }
+
+/* Estilo del Swipe to Confirm */
+.confirmar-slider {
+    position: relative;
+    background: rgba(255, 255, 255, 0.1);
+    height: 60px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.confirmar-slider__input {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0; /* Lo hacemos invisible pero funcional */
+    cursor: pointer;
+    z-index: 5;
+}
+
+.confirmar-slider__pista {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+    pointer-events: none;
+}
+
+.confirmar-slider__icono {
+    width: 45px;
+    height: 45px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    margin-right: 15px;
+}
+
+.confirmar-slider__texto {
+    font-size: 0.9rem;
+    font-weight: 500;
+    opacity: 0.8;
+}
+
+/* Efecto visual al deslizar (simulado) */
+.confirmar-slider:has(input:active) .confirmar-slider__icono {
+    transform: translateX(200px); /* Esto es solo visual mientras se mantiene pulsado */
+    transition: transform 0.5s;
+}
