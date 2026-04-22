@@ -1,15 +1,99 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Splash</title>
-
-  <!-- CSS -->
-  <link rel="stylesheet" href="../css/app.css">
-  <link rel="stylesheet" href="../css/utils.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UberX | Viaje a Marte</title>
+    <link rel="stylesheet" href="../css/app.css">
+    <link rel="stylesheet" href="../css/utils.css">
 </head>
 <body>
+
+    <main class="dispositivo-contenedor dispositivo-contenedor--mapa">
+        
+        <a href="home.html" class="boton-volver" aria-label="Volver al inicio">‹</a>
+
+        <section class="mapa-estelar">
+            <img src="../assets/img/planetas-estrellas.png" alt="Mapa de ruta de la Tierra a Marte" class="mapa-estelar__fondo">
+
+            <div class="mapa__chip mapa__chip--tierra">
+                Earth <span class="mapa__flecha">›</span>
+            </div>
+            
+            <div class="mapa__chip mapa__chip--marte">
+                Mars <span class="mapa__flecha">›</span>
+            </div>
+        </section>
+
+        <input type="checkbox" id="panel-toggle" class="panel-control-check">
+
+        <div class="panel-deslizable">
+            <label for="panel-toggle" class="panel-deslizable__tirador" title="Expandir/Contraer opciones"></label>
+            
+            <p class="panel-deslizable__alerta">Fares are higher due to space debris</p>
+
+            <div class="panel-deslizable__scroll">
+                <ul class="lista-naves">
+                    <li class="nave-item nave-item--activo">
+                        <div class="nave-item__grid">
+                            <img src="../assets/img/nave1.jpeg" alt="Crew Dragon" class="nave-item__img">
+                            <div class="nave-item__info">
+                                <h3 class="nave-item__nombre">Crew Dragon <span class="nave-item__pasajeros">👤7</span></h3>
+                                <p class="nave-item__detalle">Next Launch: 12/03/53, 19:30</p>
+                                <p class="nave-item__duracion">Journey duration: 18 Days, 13 Hours</p>
+                            </div>
+                            <div class="nave-item__precio">
+                                48.5 <span class="nave-item__moneda">🔵</span>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="nave-item">
+                        <div class="nave-item__grid">
+                            <img src="../assets/img/nave2.webp" alt="Starliner" class="nave-item__img">
+                            <div class="nave-item__info">
+                                <h3 class="nave-item__nombre">Starliner</h3>
+                                <p class="nave-item__detalle">Next Launch: 24/03/53, 12:30</p>
+                            </div>
+                            <div class="nave-item__precio">
+                                51.2 <span class="nave-item__moneda">🔵</span>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="nave-item">
+                        <div class="nave-item__grid">
+                            <img src="../assets/img/nave3.jpg" alt="Dream Chaser" class="nave-item__img">
+                            <div class="nave-item__info">
+                                <h3 class="nave-item__nombre">Dream Chaser</h3>
+                                <p class="nave-item__detalle">Next Launch: 24/03/53, 12:30</p>
+                            </div>
+                            <div class="nave-item__precio">
+                                102.5 <span class="nave-item__moneda">🔵</span>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+
+                <footer class="panel-acciones">
+                    <a href="payment.html" class="accion-link">
+                        <span class="accion-link__icono">💠</span>
+                        Connect Wallet
+                        <span class="accion-link__flecha">›</span>
+                    </a>
+
+                    <div class="confirmar-slider">
+                        <input type="range" min="0" max="100" value="0" class="confirmar-slider__input">
+                        <div class="confirmar-slider__pista">
+                            <span class="confirmar-slider__icono">›</span>
+                            <span class="confirmar-slider__texto">Swipe To Confirm Your Booking</span>
+                        </div>
+                    </div>
+                </footer>
+            </div>
+        </div>
+
+    </main>
 
 </body>
 </html>
