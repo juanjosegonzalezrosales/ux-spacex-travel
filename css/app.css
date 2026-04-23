@@ -1,24 +1,24 @@
-/* --- Variables Globales --- */
+
 :root {
-    /* Colores */
+    
     --fondo-espacial: linear-gradient(180deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
     --blanco: #ffffff;
     --accent: #00efff;
     --glass: rgba(255, 255, 255, 0.1);
     
-    /* Tipografía */
+    
     --fuente-principal: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
     --fz-xl: 2.5rem;
     --fz-lg: 1.5rem;
     --text-1: 0.9rem;
     
-    /* Utilidades */
+    
     --blur: 10px;
     --radius-xl: 24px;
     --shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
 }
 
-/* --- Reset Básico --- */
+
 * {
     margin: 0;
     padding: 0;
@@ -27,12 +27,12 @@
 
 body {
     font-family: var(--fuente-principal);
-    background-color: #111; /* Fondo para escritorio */
+    background-color: #111; 
     color: var(--blanco);
     overflow: hidden;
 }
 
-/* --- Accesibilidad --- */
+
 .visually-hidden {
     position: absolute;
     width: 1px;
@@ -44,7 +44,7 @@ body {
     border: 0;
 }
 
-/* --- Estructura Responsiva (Mobile First) --- */
+
 .dispositivo-contenedor {
     width: 100%;
     height: 100vh;
@@ -54,7 +54,7 @@ body {
     background: var(--fondo-espacial);
 }
 
-/* Desktop: Simular marco de celular */
+
 @media (min-width: 481px) {
     .dispositivo-contenedor {
         max-width: 480px;
@@ -66,9 +66,7 @@ body {
     }
 }
 
-/* --- Componentes Globales Reutilizables --- */
 
-/* Efecto Glassmorphism para tarjetas */
 .tarjeta-glass {
     background: var(--glass);
     backdrop-filter: blur(var(--blur));
@@ -77,13 +75,13 @@ body {
     border: 1px solid rgba(255, 255, 255, 0.05);
 }
 
-/* Área con scroll interno para que el navbar fijo no tape contenido */
+
 .inicio-contenido {
     height: 100%;
     overflow-y: auto;
-    padding: 1.5rem 1.5rem 6rem 1.5rem; /* Padding inferior grande para el nav */
-    scrollbar-width: none; /* Oculta scrollbar en Firefox */
+    padding: 1.5rem 1.5rem 6rem 1.5rem; 
+    scrollbar-width: none; 
 }
 .inicio-contenido::-webkit-scrollbar {
-    display: none; /* Oculta scrollbar en Chrome/Safari */
+    display: none; 
 }

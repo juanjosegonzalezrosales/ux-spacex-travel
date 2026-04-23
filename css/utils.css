@@ -9,7 +9,7 @@
     align-items: center;
     height: 100%;
     width: 100%;
-    text-decoration: none; /* Quitar subrayado del link simulado */
+    text-decoration: none; 
     color: inherit;
     position: relative;
 }
@@ -26,7 +26,7 @@
 }
 
 .splash__logo {
-    width: 100%; /* Tamaño del logo */
+    width: 100%; 
     height: auto;
     filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.5));
 }
@@ -38,7 +38,7 @@
     opacity: 0.7;
 }
 
-/* --- Animaciones --- */
+
 @keyframes fadeInUp {
     from {
         opacity: 0;
@@ -50,17 +50,17 @@
     }
 }
 
-/* Efecto de hover sutil para indicar que se puede hacer clic */
+
 .splash:hover .splash__logo {
     transform: scale(1.05);
     transition: transform 0.3s ease;
 }
 
 /* =========================================
-   VISTA: Inicio (Home)
+   VISTA: Home
    ========================================= */
 
-/* --- Cabecera --- */
+
 .inicio__cabecera {
     display: flex;
     align-items: center;
@@ -81,7 +81,7 @@
     font-weight: 600;
 }
 
-/* --- Banner --- */
+
 .inicio__banner {
     display: flex;
     position: relative;
@@ -123,7 +123,7 @@
     z-index: 1;
 }
 
-/* --- Acciones Rápidas --- */
+
 .inicio__acciones {
     display: flex;
     justify-content: space-between;
@@ -133,7 +133,7 @@
 
 .accion-btn {
     flex: 1;
-    background: #f4f4f4; /* Fondo claro de los botones */
+    background: #f4f4f4; 
     border: none;
     border-radius: var(--radius-xl);
     padding: 1rem 0.5rem;
@@ -163,7 +163,7 @@
     font-size: 0.9rem;
 }
 
-/* --- Buscador --- */
+
 .inicio__buscador {
     display: flex;
     align-items: center;
@@ -199,7 +199,7 @@
     font-weight: 500;
 }
 
-/* --- Destinos --- */
+
 .lista-destinos {
     list-style: none;
 }
@@ -241,13 +241,13 @@
     color: rgba(255, 255, 255, 0.5);
 }
 
-/* --- Navegación Inferior --- */
+
 .navegacion-inferior {
     position: absolute;
     bottom: 0;
     left: 0;
     width: 100%;
-    background: rgba(36, 36, 62, 0.85); /* Fondo base con opacidad */
+    background: rgba(36, 36, 62, 0.85); 
     backdrop-filter: blur(15px);
     -webkit-backdrop-filter: blur(15px);
     border-top-left-radius: var(--radius-xl);
@@ -263,7 +263,7 @@
     position: relative;
 }
 
-/* Línea separadora en el centro */
+
 .navegacion-inferior__lista::after {
     content: '';
     position: absolute;
@@ -297,7 +297,7 @@
 }
 
 /* =========================================
-   VISTA: Travel - Map Overview
+   VISTA: Travel
    ========================================= */
 
 .dispositivo-contenedor--mapa {
@@ -324,11 +324,11 @@
     z-index: 20;
 }
 
-/* --- Mapa y Chips --- */
+
 .mapa-estelar {
     position: relative;
     width: 100%;
-    flex-grow: 1; /* Ocupa el espacio restante arriba del panel */
+    flex-grow: 1;
     overflow: hidden;
     background-color: #000;
 }
@@ -336,7 +336,7 @@
 .mapa-estelar__fondo {
     width: 100%;
     height: 58%;
-    object-fit: cover; /* Asegura que la imagen llene el espacio sin deformarse */
+    object-fit: cover;
     display: block;
 }
 
@@ -358,15 +358,15 @@
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
 }
 
-/* Posicionamiento sobre la imagen de fondo */
 
-/* Cerca de la Tierra (Abajo a la izquierda) */
+
+
 .mapa__chip--tierra {
-    bottom: 55%; /* Ajustado para que se vea justo arriba del panel contraído */
+    bottom: 55%;
     left: 5%;
 }
 
-/* Cerca de Marte (Arriba a la derecha) */
+
 .mapa__chip--marte {
     top: 10%;
     right: 18%;
@@ -377,9 +377,9 @@
     font-size: 1.1rem;
 }
 
-/* --- LÓGICA DEL BOTTOM SHEET (El Checkbox Hack) --- */
+
 .panel-control-check {
-    display: none; /* Escondemos el checkbox */
+    display: none; 
 }
 
 .panel-deslizable {
@@ -387,7 +387,7 @@
     bottom: 0;
     left: 0;
     width: 100%;
-    height: 320px; /* Altura por defecto (Contraído) */
+    height: 320px; 
     background: rgba(28, 25, 45, 0.95);
     backdrop-filter: blur(20px);
     border-radius: 30px 30px 0 0;
@@ -398,9 +398,9 @@
     flex-direction: column;
 }
 
-/* Cuando el checkbox está activado, el panel crece */
+
 .panel-control-check:checked + .panel-deslizable {
-    height: 80vh; /* Altura expandido */
+    height: 80vh; 
 }
 
 .panel-deslizable__tirador {
@@ -425,7 +425,7 @@
     flex-grow: 1;
 }
 
-/* --- Lista de Naves --- */
+
 .lista-naves {
     list-style: none;
     margin-bottom: 20px;
@@ -434,11 +434,11 @@
 .nave-item {
     padding: 1rem 0;
     border-bottom: 1px solid rgba(255, 255, 255, 0.05);
-    opacity: 0.4; /* Opacidad baja para los no seleccionados */
+    opacity: 0.4; 
     transition: 0.3s;
 }
 
-/* Ocultar naves extras cuando el panel está contraído */
+
 .panel-control-check:not(:checked) + .panel-deslizable .nave-item:not(.nave-item--activo) {
     display: none;
 }
@@ -457,7 +457,7 @@
 .nave-item__duracion { font-size: 0.75rem; color: var(--accent); margin-top: 2px; }
 .nave-item__precio { font-size: 1.2rem; font-weight: 600; display: flex; align-items: center; gap: 5px; }
 
-/* --- Acciones y Swipe --- */
+
 .panel-acciones {
     margin-top: 20px;
     display: flex;
@@ -477,7 +477,7 @@
 
 .accion-link__flecha { margin-left: auto; opacity: 0.5; }
 
-/* Estilo del Swipe to Confirm */
+
 .confirmar-slider {
     position: relative;
     background: rgba(255, 255, 255, 0.1);
@@ -492,7 +492,7 @@
     position: absolute;
     width: 100%;
     height: 100%;
-    opacity: 0; /* Lo hacemos invisible pero funcional */
+    opacity: 0; 
     cursor: pointer;
     z-index: 5;
 }
@@ -523,9 +523,9 @@
     opacity: 0.8;
 }
 
-/* Efecto visual al deslizar (simulado) */
+
 .confirmar-slider:has(input:active) .confirmar-slider__icono {
-    transform: translateX(200px); /* Esto es solo visual mientras se mantiene pulsado */
+    transform: translateX(200px); 
     transition: transform 0.5s;
 }
 
@@ -544,13 +544,13 @@
    ========================================= */
 
 .dispositivo-contenedor--pago {
-    background-color: #0d1117; /* Fondo oscuro profundo */
+    background-color: #0d1117; 
     color: white;
     display: flex;
     flex-direction: column;
 }
 
-/* --- Header --- */
+
 .header-pago {
     display: flex;
     align-items: center;
@@ -574,7 +574,7 @@
     font-weight: 600;
 }
 
-/* --- Buscador --- */
+
 .contenido-pago {
     padding: 0 20px;
     flex-grow: 1;
@@ -603,7 +603,7 @@
     font-size: 0.9rem;
 }
 
-/* --- Lista de Métodos --- */
+
 .lista-metodos {
     display: flex;
     flex-direction: column;
@@ -660,7 +660,7 @@
 }
 
 .badge-default {
-    background: #f1c40f; /* Amarillo del chip Default */
+    background: #f1c40f; 
     color: #000;
     font-size: 0.7rem;
     font-weight: 700;
@@ -671,7 +671,7 @@
     margin: 6px 0px;
 }
 
-/* --- Acciones --- */
+
 .metodo-card__acciones {
     display: flex;
     gap: 15px;
@@ -696,7 +696,7 @@
     width: 25px;
 }
 
-/* --- Footer Sticky --- */
+
 .footer-pago {
     padding: 20px;
 }
@@ -717,26 +717,26 @@
     background: #2d333b;
 }
 /* =========================================
-   VISTA #5: Receipt (CORRECCIÓN FINAL)
+   VISTA #5: Receipt 
    ========================================= */
 
 .vista-recibo-fondo {
     background: radial-gradient(circle at top, #1c192d 0%, #0d1117 100%);
     display: flex;
     flex-direction: column;
-    overflow: hidden; /* Importante para que el scroll solo ocurra dentro */
+    overflow: hidden; 
 }
 
-/* Contenedor con scroll vertical */
+
 .recibo-scroll-container {
     flex: 1;
     overflow-y: auto;
     padding-bottom: 20px;
-    scrollbar-width: none; /* Oculta la barra en Firefox */
+    scrollbar-width: none; 
 }
 
 .recibo-scroll-container::-webkit-scrollbar {
-    display: none; /* Oculta la barra en Chrome/Safari */
+    display: none; 
 }
 
 .contenido-recibo {
@@ -839,10 +839,10 @@
 }
 
 .espaciador-final {
-    height: 40px; /* Para que el footer no pise el final de la card */
+    height: 40px; 
 }
 
-/* Footer de Acciones */
+
 .footer-acciones-recibo {
     display: flex;
     justify-content: space-around;
