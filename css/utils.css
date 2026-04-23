@@ -538,3 +538,181 @@
     background-color: rgba(255, 255, 255, 0.5);
     transition: transform 0.3s ease;
 }
+
+/* =========================================
+   VISTA #4: Payment Methods
+   ========================================= */
+
+.dispositivo-contenedor--pago {
+    background-color: #0d1117; /* Fondo oscuro profundo */
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- Header --- */
+.header-pago {
+    display: flex;
+    align-items: center;
+    padding: var(--space-5) 20px;
+    position: relative;
+    margin: 30px 0px
+}
+
+.boton-back {
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+    position: absolute;
+    left: 20px;
+}
+
+.header-pago__titulo {
+    flex-grow: 1;
+    text-align: center;
+    font-size: var(--fz-lg);
+    font-weight: 600;
+}
+
+/* --- Buscador --- */
+.contenido-pago {
+    padding: 0 20px;
+    flex-grow: 1;
+}
+
+.buscador-contenedor {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.buscador-icono {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.5;
+}
+
+.buscador-input {
+    width: 100%;
+    background: #161b22;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 12px 12px 12px 45px;
+    color: white;
+    font-size: 0.9rem;
+}
+
+/* --- Lista de Métodos --- */
+.lista-metodos {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+}
+
+.metodo-card {
+    display: flex;
+    align-items: center;
+    padding: 20px 20px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.metodo-card:focus {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+}
+
+.metodo-card__logo {
+    width: 40px;
+    height: 40px;
+    background: #1c2128;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 15px;
+}
+
+.metodo-card__logo img {
+    max-width: 25px;
+}
+
+.metodo-card__info {
+    flex-grow: 1;
+}
+
+.metodo-card__linea-superior {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.metodo-card__nombre {
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.metodo-card__detalle {
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.5);
+    margin-top: 4px;
+}
+
+.badge-default {
+    background: #f1c40f; /* Amarillo del chip Default */
+    color: #000;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 1px 8px;
+    border-radius: 6px;
+    text-transform: uppercase;
+    text-align: center;
+    margin: 6px 0px;
+}
+
+/* --- Acciones --- */
+.metodo-card__acciones {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-accion {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    padding: 5px;
+    opacity: 0.7;
+}
+
+.btn-accion:hover {
+    opacity: 1;
+}
+
+.btn-accion--delete {
+    color: #e74c3c;
+    width: 25px;
+}
+
+/* --- Footer Sticky --- */
+.footer-pago {
+    padding: 20px;
+}
+
+.btn-primario-grande {
+    width: 100%;
+    background: #1c2128;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+    padding: 18px;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-primario-grande:active {
+    background: #2d333b;
+}

@@ -1,11 +1,89 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Splash</title>
-
-  <!-- CSS -->
-  <link rel="stylesheet" href="../css/app.css">
-  <link rel="stylesheet" href="../css/utils.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UberX | Payment Methods</title>
+    <link rel="stylesheet" href="../css/app.css">
+    <link rel="stylesheet" href="../css/utils.css">
 </head>
+<body>
+
+    <main class="dispositivo-contenedor dispositivo-contenedor--pago">
+        
+        <header class="header-pago">
+            <a href="travel.html" class="boton-back" aria-label="Back">
+                <span class="icono-back">←</span>
+            </a>
+            <h1 class="header-pago__titulo">Payment Methods</h1>
+        </header>
+
+        <div class="contenido-pago">
+            <div class="buscador-contenedor">
+                <span class="buscador-icono">🔍</span>
+                <input type="search" class="buscador-input" placeholder="Search payment methods">
+            </div>
+
+            <section class="lista-metodos" aria-label="List of payment methods">
+                
+                <div class="metodo-card" role="button" tabindex="0">
+                    <div class="metodo-card__logo">
+                        <img src="../assets/img/visa.png" alt="visa">
+                    </div>
+                    <div class="metodo-card__info">
+                        <div class="metodo-card__linea-superior">
+                            <span class="metodo-card__nombre">**** **** **** 1234</span>
+                            
+                        </div>
+                        <p class="metodo-card__detalle">Expires 12/25</p>
+                    </div>
+                    <div class="metodo-card__acciones">
+                        <span class="badge-default">Default</span>
+                        <button class="btn-accion" title="More options">⋮</button>
+                    </div>
+                </div>
+
+                <div class="metodo-card" role="button" tabindex="0">
+                    <div class="metodo-card__logo metodo-card__logo--placeholder">
+                        <span>💳</span>
+                    </div>
+                    <div class="metodo-card__info">
+                        <span class="metodo-card__nombre">**** **** **** 5678</span>
+                        <p class="metodo-card__detalle">Expires 01/26</p>
+                    </div>
+                    <div class="metodo-card__acciones">
+                        <button class="btn-accion btn-accion--edit" title="Edit">✏️</button>
+                        <button class="btn-accion btn-accion--delete" title="Delete">
+                          <img src="../assets/img/iconoBasuraRojas.png" alt="eliminar">
+                        </button>
+                    </div>
+                </div>
+
+                <div class="metodo-card" role="button" tabindex="0">
+                    <div class="metodo-card__logo">
+                        <img src="../assets/img/paypal.webp" alt="PayPal">
+                    </div>
+                    <div class="metodo-card__info">
+                        <span class="metodo-card__nombre">PayPal</span>
+                    </div>
+                    <div class="metodo-card__acciones">
+                        <button class="btn-accion btn-accion--edit" title="Edit">✏️</button>
+                        <button class="btn-accion btn-accion--delete" title="Delete">
+                          <img src="../assets/img/iconoBasuraRojas.png" alt="eliminar">
+                        </button>
+                    </div>
+                </div>
+
+            </section>
+        </div>
+
+        <footer class="footer-pago">
+          <a href="receipt.html">
+            <button class="btn-primario-grande">Add New Method</button>
+          </a>
+        </footer>
+
+    </main>
+
+</body>
+</html>
