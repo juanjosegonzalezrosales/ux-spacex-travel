@@ -1,11 +1,107 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Splash</title>
-
-  <!-- CSS -->
-  <link rel="stylesheet" href="../css/app.css">
-  <link rel="stylesheet" href="../css/utils.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UberX | Receipt</title>
+    <link rel="stylesheet" href="../css/app.css">
+    <link rel="stylesheet" href="../css/utils.css">
 </head>
+<body>
+
+    <main class="dispositivo-contenedor vista-recibo-fondo">
+        
+        <header class="header-pago">
+            <a href="./payment-methods.html" class="boton-back" aria-label="Back">
+                <span class="icono-back">←</span>
+            </a>
+            <h1 class="header-pago__titulo">Receipt</h1>
+        </header>
+
+        <div class="recibo-scroll-container">
+            <div class="contenido-recibo">
+                <section class="card-recibo">
+                    <div class="card-recibo__monto-bloque">
+                        <h2 class="monto-principal">$859.50</h2>
+                        <p class="aerolinea-nombre">Airline Name</p>
+                        <p class="fecha-viaje">15th Oct 2024, 08:15 AM</p>
+                    </div>
+
+                    <hr class="divisor-recibo">
+
+                    <div class="seccion-vuelo">
+                        <p class="label-seccion">Flight Details</p>
+                        <div class="vuelo-layout">
+                            <div class="parada">
+                                <span class="v-emoji">🛫</span>
+                                <span class="ciudad">JFK</span>
+                                <span class="hora">10:30 AM</span>
+                            </div>
+                            <div class="conector-flecha">→</div>
+                            <div class="parada">
+                                <span class="v-emoji">🛬</span>
+                                <span class="ciudad">LAX</span>
+                                <span class="hora">01:45 PM</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="desglose-pago">
+                        <div class="fila-ticket">
+                            <span>Flight Number</span>
+                            <span class="valor">AN123</span>
+                        </div>
+                        <div class="fila-ticket">
+                            <span>Seat</span>
+                            <span class="valor">24A</span>
+                        </div>
+                        <hr class="divisor-punteado">
+                        <div class="fila-ticket">
+                            <span>Fare</span>
+                            <span class="valor">$780.00</span>
+                        </div>
+                        <div class="fila-ticket">
+                            <span>Taxes & Fees</span>
+                            <span class="valor">$79.50</span>
+                        </div>
+                        <div class="fila-ticket fila-total">
+                            <span>Total</span>
+                            <span class="valor-total">$859.50</span>
+                        </div>
+                    </div>
+
+                    <div class="metadatos-recibo">
+                        <div class="meta-item">
+                            <span class="meta-label">💳 Payment Method</span>
+                            <span class="meta-info">Amex **** 5678</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">🏷️ Category</span>
+                            <span class="chip-categoria">Travel</span>
+                        </div>
+                    </div>
+                </section>
+                
+                <div class="espaciador-final"></div>
+            </div>
+        </div>
+
+        <footer class="footer-acciones-recibo">
+            <button class="btn-recibo-accion">
+                <span>📤</span>
+                <label>Share</label>
+            </button>
+            <button class="btn-recibo-accion">
+                <span>📥</span>
+                <label>Download</label>
+            </button>
+            <button class="btn-recibo-accion">
+                <span>✏️</span>
+                <label>Categorize</label>
+            </button>
+        </footer>
+
+    </main>
+
+</body>
+</html>

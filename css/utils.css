@@ -716,3 +716,151 @@
 .btn-primario-grande:active {
     background: #2d333b;
 }
+/* =========================================
+   VISTA #5: Receipt (CORRECCIÓN FINAL)
+   ========================================= */
+
+.vista-recibo-fondo {
+    background: radial-gradient(circle at top, #1c192d 0%, #0d1117 100%);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; /* Importante para que el scroll solo ocurra dentro */
+}
+
+/* Contenedor con scroll vertical */
+.recibo-scroll-container {
+    flex: 1;
+    overflow-y: auto;
+    padding-bottom: 20px;
+    scrollbar-width: none; /* Oculta la barra en Firefox */
+}
+
+.recibo-scroll-container::-webkit-scrollbar {
+    display: none; /* Oculta la barra en Chrome/Safari */
+}
+
+.contenido-recibo {
+    padding: 10px 15px;
+}
+
+.card-recibo {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 24px;
+    padding: 25px 20px;
+    margin-bottom: 20px;
+}
+
+.monto-principal {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 4px;
+}
+
+.aerolinea-nombre { opacity: 0.6; font-size: 0.9rem; }
+.fecha-viaje { opacity: 0.4; font-size: 0.8rem; margin-top: 4px; }
+
+.divisor-recibo {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.1);
+    border: none;
+    margin: 20px 0;
+}
+
+.label-seccion {
+    color: var(--accent);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.vuelo-layout {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.parada { display: flex; flex-direction: column; }
+.ciudad { font-size: 1.1rem; font-weight: 600; color: #fff; }
+.hora { font-size: 0.8rem; opacity: 0.5; }
+.conector-flecha { color: var(--accent); }
+
+.desglose-pago {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.fila-ticket {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+}
+
+.divisor-punteado {
+    border: none;
+    border-top: 1px dashed rgba(255, 255, 255, 0.2);
+}
+
+.fila-total {
+    font-size: 1.1rem;
+    color: #fff;
+    margin-top: 5px;
+}
+
+.valor-total {
+    color: var(--accent) !important;
+    font-weight: 700;
+}
+
+.metadatos-recibo {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.meta-item {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+}
+
+.chip-categoria {
+    background: rgba(0, 239, 255, 0.1);
+    color: var(--accent);
+    padding: 2px 10px;
+    border-radius: 8px;
+}
+
+.espaciador-final {
+    height: 40px; /* Para que el footer no pise el final de la card */
+}
+
+/* Footer de Acciones */
+.footer-acciones-recibo {
+    display: flex;
+    justify-content: space-around;
+    padding: 15px;
+    background: rgba(13, 17, 23, 0.95);
+    backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.btn-recibo-accion {
+    background: none;
+    border: none;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.7rem;
+}
+
+.btn-recibo-accion span { font-size: 1.1rem; }
