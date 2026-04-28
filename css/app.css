@@ -50,6 +50,8 @@ body {
     height: 100vh;
     margin: 0 auto;
     position: relative;
+    display: flex;
+    flex-direction: column;
     overflow: hidden;
     background: var(--fondo-espacial);
 }

@@ -588,8 +588,7 @@
 .buscador-icono {
     position: absolute;
     left: 15px;
-    top: 50%;
-    transform: translateY(-50%);
+    top: 10px;
     opacity: 0.5;
 }
 
@@ -864,3 +863,33 @@
 }
 
 .btn-recibo-accion span { font-size: 1.1rem; }
+
+/* =========================================
+   VISTA #6: missions 
+   ========================================= */
+    .contenido-principal {
+    display: grid;
+    grid-template-columns: 2*(2fr);
+    grid-template-rows: 2*(2fr);
+    flex: 1;
+   }
+
+   .cards-conteiner {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    margin: 0;
+  
+   }
+
+   .buscador-margin{
+    margin: 0;
+   }
+
+   .card-mission {
+
+    max-width: 95%;
+   }
+
+   .footer-mission{
+    bottom: 0;
+   }
